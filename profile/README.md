@@ -1,4 +1,4 @@
-<img width="800" height="207" alt="reponomics-banner" src="https://github.com/user-attachments/assets/18907c8a-a040-4890-8d89-c4571ea6fe71" />
+<img width="1000" alt="reponomics-banner" src="https://github.com/user-attachments/assets/18907c8a-a040-4890-8d89-c4571ea6fe71" />
 
 ## Private Data Dashboard, Public Hosting
 
