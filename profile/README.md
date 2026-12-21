@@ -1,12 +1,29 @@
-<img width="1000" alt="reponomics-banner" src="https://github.com/user-attachments/assets/18907c8a-a040-4890-8d89-c4571ea6fe71" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reponomics/.github/main/profile/assets/reponomics-uppercase-dark.svg">
+  <img src="https://raw.githubusercontent.com/reponomics/.github/main/profile/assets/reponomics-uppercase-light.svg" alt="Reponomics" width="360">
+</picture>
 
-## Private Data Dashboard, Public Hosting
+<h2>Building tools to help you maintain</h2>
 
-> [!IMPORTANT]
-> **Public Pre-Release Stage:** This product is currently in a public pre-release stage in order to harden our security and CI workflows in public. It is not recommended for use or adoption, and no guarantees are made regarding functionality or consistency with future versions post-`v1`.
+### Open Source Security
 
-We built a template repository that anyone can use to immediately start collecting, storing, and analyzing your repositories' traffic and growth data. You control your data - no third parties have access, no tracking, no fees - it's all managed by workflows that you control. It comes with a rich, interactive HTML dashboard for analysis across all your repos. And, _you can host it directly on GitHub Pages_ - privately encrypted, so you control who has access.
+We've built a set of independent resources for understanding and working with the Open Source Security Foundation's (OpenSSF) Best Practices badge program and the supply chain security scanner Scorecard.
 
-**Your own private BI dashboard, hosted on your own public GitHub Pages site, giving you access to the data you need to grow and maintain your projects across GitHub. Perfect for solo founders, indie developers, open source maintainers, and vibe coders alike. You can even run it from a public repo on a free account.**
+**[Badge Buddy](https://github.com/reponomics/badge-buddy)** is a Claude Code plugin that enables Claude to provide expert guidance and implementation assistance to projects that want to achieve a Best Practices badge (Metal or Baseline), or improve their Scorecard score. It integrates with the Best Practices MCP server for retrieving data and preparing assessment updates that can be submitted to [bestpractices.dev](https://www.bestpractices.dev).
 
-It couldn't get any simpler.
+- **[Best Practices MCP](https://github.com/reponomics/best-practices-mcp)** gives agents access to the Best Practices badge public data, including assessments and project progress, as well as the badge criteria across all levels of the Metal series and Baseline.
+- **[Learn from the BEST](https://best.reponomics.org)** is a community research tool that offers advanced searches, including full-text search, over the entire Best Practices public assessment dataset. Study the Best Practices badge ecosystem, and explore the dataset to see how successful projects respond to the assessment criteria.  [Explore the data](https://best.reponomics.org) · [Source](https://github.com/reponomics/learn-from-the-best)
+
+### Maintainer tooling
+
+<a href="https://github.com/reponomics/treestamp"><img src="https://raw.githubusercontent.com/reponomics/.github/main/profile/assets/treestamp.png" alt="treestamp web editor showing a directory tree with annotations and controls for hiding entries" width="640"></a>
+
+**[treestamp](https://github.com/reponomics/treestamp)** is an open source editor for directory trees, available from the terminal or via the [web editor](https://treestamp.reponomics.org). **treestamp** makes it easier to maintain up-to-date directory trees for project documentation, and supports multiple output styles, in Markdown and SVG.
+
+- **[PolicyChecks](https://github.com/reponomics/PolicyChecks)** — Public badges for repository policy settings.
+
+### In development
+
+- **[Reponomics Dashboard](https://github.com/reponomics/reponomics-dashboard)** — A dashboard for repository insights and growth metrics across all of your projects.
+
+[Website](https://reponomics.org) · [All repositories](https://github.com/orgs/reponomics/repositories)
